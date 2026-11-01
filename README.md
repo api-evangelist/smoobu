@@ -1,4 +1,4 @@
-# Smoobu (smoobu)
+# Smoobu
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,159 +64,127 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Smoobu is an all-in-one vacation rental channel manager and property management system for short-term rental hosts and property managers. It synchronizes availability, rates, and reservations across Airbnb, Booking.com, Vrbo, and other channels, and provides a booking website, unified guest inbox, automated messaging, guest online check-in, invoicing, and dynamic pricing. The Smoobu REST API (base `https://login.smoobu.com/api`) lets Professional subscribers and integration partners read and write apartments, reservations, rates and availability, guests, and guest messages, and receive webhook notifications when bookings change. Authentication is via an API key header (with HMAC-signed requests recommended and OAuth 2 available for partners).
+Smoobu is an all-in-one vacation rental channel manager and property management system for short-term rental hosts and property managers. It synchronizes availability, rates, and reservations across Airbnb, Booking.com, Vrbo, and other channels, and provides a booking website, unified guest inbox, automated messaging, guest online check-in, invoicing, and dynamic pricing. The Smoobu REST API (base https://login.smoobu.com/api) lets Professional subscribers and integration partners read and write apartments, reservations, rates and availability, guests, and guest messages, and receive webhook notifications when bookings change. Authentication is via an API key header (with HMAC-signed requests recommended and OAuth 2 available for partners).
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/smoobu/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/smoobu/refs/heads/main/apis.yml)
+**Areas:** Vacation Rentals · Channel Manager · Property Management · Short-Term Rental · Reservations · Hospitality
 
-## Tags
+## Smoobu on APIs.io
 
-- Vacation Rental
-- Channel Manager
-- Property Management
-- Short-Term Rental
-- Reservations
-- Hospitality
+Everything profiled for Smoobu is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/smoobu/](https://apis.io/providers/smoobu/)** — or go straight to one of the APIs or properties below.
 
-## Timestamps
+### APIs (6)
 
-- **Created:** 2026-07-03
-- **Modified:** 2026-07-03
+- [Smoobu Apartments API](https://apis.io/apis/smoobu/smoobu-apartments-api/) — Properties / listings in the Smoobu account.
+- [Smoobu Guests API](https://apis.io/apis/smoobu/smoobu-guests-api/) — Guest contact records.
+- [Smoobu Messaging API](https://apis.io/apis/smoobu/smoobu-messaging-api/) — Reservation messages and unified inbox threads.
+- [Smoobu Rates and Availability API](https://apis.io/apis/smoobu/smoobu-rates-and-availability-api/) — Daily rates, prices, availability, and booking availability checks.
+- [Smoobu Reservations API](https://apis.io/apis/smoobu/smoobu-reservations-api/) — Bookings across all connected channels and their price elements.
+- [Smoobu User API](https://apis.io/apis/smoobu/smoobu-user-api/) — The authenticated Smoobu account.
 
-## APIs
+### Published properties
 
-### Smoobu Reservations API
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-List, retrieve, create, update, and delete reservations (bookings) across all connected channels, with rich filtering by created, arrival, departure, and modified dates. Manage per-reservation price elements (line items) and read the booking, guest, channel, and payment details behind each stay.
+#### Agentic access (1)
 
-- **Human URL:** [https://docs.smoobu.com/](https://docs.smoobu.com/)
-- **Base URL:** `https://login.smoobu.com/api`
+Which operations an agent can call, which act, and which need a human in the loop.
 
-#### Tags
+- [Smoobu Agentic Access](https://apis.io/agentic-access/smoobu/smoobu-agentic-access/)
 
-- Reservations
-- Bookings
-- Price Elements
+#### Collections (7)
 
-#### Properties
+Postman and Open Collection request collections.
 
-- [Documentation](https://docs.smoobu.com/)
-- [API Reference](https://docs.smoobu.com/)
-- [OpenAPI](openapi/smoobu-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/smoobu.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/smoobu.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [Smoobu API](https://apis.io/collections/smoobu/open-smoobu/)
+- [Smoobu Apartments API](https://apis.io/collections/smoobu/open-smoobu-apartments-api/)
+- [Smoobu Apartments Guests API](https://apis.io/collections/smoobu/open-smoobu-guests-api/)
+- [Smoobu Apartments Messaging API](https://apis.io/collections/smoobu/open-smoobu-messaging-api/)
+- [Smoobu Apartments Rates and Availability API](https://apis.io/collections/smoobu/open-smoobu-rates-and-availability-api/)
+- [Smoobu Apartments Reservations API](https://apis.io/collections/smoobu/open-smoobu-reservations-api/)
+- [Smoobu Apartments User API](https://apis.io/collections/smoobu/open-smoobu-user-api/)
 
-### Smoobu Apartments API
+#### Security (2)
 
-List all apartments (properties/listings) in a Smoobu account and retrieve a single apartment's details - name, location, currency, rooms, amenities, and connected-channel metadata used to scope reservations, rates, and availability.
+Authentication, trust centre, and vulnerability disclosure.
 
-- **Human URL:** [https://docs.smoobu.com/](https://docs.smoobu.com/)
-- **Base URL:** `https://login.smoobu.com/api`
+- [Smoobu Authentication](https://apis.io/security/smoobu/smoobu-authentication/)
+- [Smoobu Domain Security](https://apis.io/security/smoobu/smoobu-domain-security/)
 
-#### Tags
+#### Plans and pricing (1)
 
-- Apartments
-- Properties
-- Listings
+Published plans, tiers and prices.
 
-#### Properties
+- [Smoobu Plans Pricing](https://apis.io/plans/smoobu/smoobu-plans-pricing/)
 
-- [Documentation](https://docs.smoobu.com/)
-- [API Reference](https://docs.smoobu.com/)
-- [OpenAPI](openapi/smoobu-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/smoobu.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/smoobu.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+#### Rate limits (1)
 
-### Smoobu Rates and Availability API
+Published request limits.
 
-Read daily rates, prices, availability, and minimum-length-of-stay per apartment over a date range, and push rate, price, availability, and restriction updates back to Smoobu (which propagates them to connected channels). Check bookable availability and quote a price for a stay via the booking availability endpoint.
+- [Smoobu Rate Limits](https://apis.io/rate-limits/smoobu/smoobu-rate-limits/)
 
-- **Human URL:** [https://docs.smoobu.com/](https://docs.smoobu.com/)
-- **Base URL:** `https://login.smoobu.com/api`
+#### FinOps (1)
 
-#### Tags
+What the API costs to run, by operation.
 
-- Rates
-- Availability
-- Pricing
+- [Smoobu Finops](https://apis.io/finops/smoobu/smoobu-finops/)
 
-#### Properties
+## Where to find this API
 
-- [Documentation](https://docs.smoobu.com/)
-- [API Reference](https://docs.smoobu.com/)
-- [OpenAPI](openapi/smoobu-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/smoobu.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/smoobu.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-### Smoobu Guests API
-
-List and retrieve guest records - name, contact details, address, language, and the reservations associated with each guest - for use in CRM, communication, and guest-experience workflows.
-
-- **Human URL:** [https://docs.smoobu.com/](https://docs.smoobu.com/)
-- **Base URL:** `https://login.smoobu.com/api`
-
-#### Tags
-
-- Guests
-- Contacts
-- CRM
-
-#### Properties
-
-- [Documentation](https://docs.smoobu.com/)
-- [API Reference](https://docs.smoobu.com/)
-- [OpenAPI](openapi/smoobu-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/smoobu.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/smoobu.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Smoobu Messaging API
-
-Read the message history for a reservation, list message threads across the unified inbox, and send messages to the guest or to the host (channel) on a reservation - powering automated guest communication and support tooling.
-
-- **Human URL:** [https://docs.smoobu.com/](https://docs.smoobu.com/)
-- **Base URL:** `https://login.smoobu.com/api`
-
-#### Tags
-
-- Messages
-- Inbox
-- Guest Communication
-
-#### Properties
-
-- [Documentation](https://docs.smoobu.com/)
-- [API Reference](https://docs.smoobu.com/)
-- [OpenAPI](openapi/smoobu-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/smoobu.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/smoobu.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Smoobu Webhooks
-
-Register an HTTPS endpoint to receive server-to-server webhook callbacks when reservations change. Smoobu POSTs a JSON payload with an action field (newReservation, updateReservation, cancelReservation, deleteReservation), the account user id, and the affected reservation data, so integrations can stay in sync without polling.
-
-- **Human URL:** [https://docs.smoobu.com/](https://docs.smoobu.com/)
-- **Base URL:** `https://login.smoobu.com/api`
-
-#### Tags
-
-- Webhooks
-- Events
-- Notifications
-
-#### Properties
-
-- [Documentation](https://docs.smoobu.com/)
-- [OpenAPI](openapi/smoobu-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-
-## Common Properties
-
-- [LinkedIn](https://www.linkedin.com/company/smoobu)
 - [Website](https://www.smoobu.com)
 - [Documentation](https://docs.smoobu.com/)
-- [Plans](plans/smoobu-plans-pricing.yml)
-- [Rate Limits](rate-limits/smoobu-rate-limits.yml)
-- [Fin Ops](finops/smoobu-finops.yml)
+- [Blog](https://www.smoobu.com/blog/)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 27.5** — thin · rubric 0.24.0 · scored 2026-10-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 53.6 |
+| Contract governance | 0.0 |
+| Operational transparency | 5.3 |
+| Developer ergonomics | 32.1 |
+| Access clarity | 7.9 |
+
+**Agent readiness 17.9** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/smoobu/](https://apis.io/providers/smoobu/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Smoobu: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/smoobu/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
