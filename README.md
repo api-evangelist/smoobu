@@ -91,6 +91,20 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Smoobu Agentic Access](https://apis.io/agentic-access/smoobu/smoobu-agentic-access/)
 
+#### JSON Schema (3)
+
+The data models the API reads and writes.
+
+- [MessageInput](https://apis.io/schemas/smoobu/smoobu-message-input/)
+- [RatesInput](https://apis.io/schemas/smoobu/smoobu-rates-input/)
+- [ReservationInput](https://apis.io/schemas/smoobu/smoobu-reservation-input/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Smoobu Context](https://apis.io/jsonld/smoobu/smoobu-context/)
+
 #### Collections (7)
 
 Postman and Open Collection request collections.
@@ -103,6 +117,12 @@ Postman and Open Collection request collections.
 - [Smoobu Apartments Reservations API](https://apis.io/collections/smoobu/open-smoobu-reservations-api/)
 - [Smoobu Apartments User API](https://apis.io/collections/smoobu/open-smoobu-user-api/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Smoobu API Rules](https://apis.io/rules/smoobu/smoobu-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -110,11 +130,12 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Smoobu Authentication](https://apis.io/security/smoobu/smoobu-authentication/)
 - [Smoobu Domain Security](https://apis.io/security/smoobu/smoobu-domain-security/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Smoobu Plans Pricing](https://apis.io/plans/smoobu/smoobu-plans-pricing/)
+- [Smoobu Pricing](https://apis.io/plans/smoobu/smoobu-pricing/)
 
 #### Rate limits (1)
 
@@ -134,22 +155,27 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.smoobu.com)
 - [Documentation](https://docs.smoobu.com/)
+- [Pricing](https://www.smoobu.com/en/pricing/)
+- [Support](https://support.smoobu.com/hc/en-us/requests/new?ticket_form_id=34330246121362)
 - [Blog](https://www.smoobu.com/blog/)
+- [Terms of service](https://www.smoobu.com/en/terms/)
+- [Privacy policy](https://www.smoobu.com/en/privacy-policy/)
+- [GitHub](https://github.com/smoobu)
 
 ## API Evangelist rating
 
-**Kin Score 27.5** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 29.1** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 53.6 |
-| Contract governance | 0.0 |
-| Operational transparency | 5.3 |
+| Contract quality | 58.4 |
+| Contract governance | 13.6 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 32.1 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 17.9** — agent-aware
+**Agent readiness 24.7** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -159,7 +185,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -172,8 +198,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/smoobu/](https://apis.io/providers/smoobu/).
 
